@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I am Anushka Pawn!
 
-<!--
-**anushka20-bless/anushka20-bless** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28).
+- Currently learning Python, Linux shell scripting, and Git/GitHub workflows.
+- Interested in Cybersecurity, Ethical Hacking, and Network Security.
+- Exploring programming and developing my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+| Languages | Python (Beginner), Bash |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+
+## Featured Projects
+
+- **CSE103 Lab – LAB 3**
+- Git workflows, API interaction, and Markdown documentation.
+- GitHub Repository: https://github.com/anushka20-bless/cse103-lab-LAB3
+
+## Currently Working On
+
+- Semester 1 lab projects.
+- Learning Python programming.
+- Improving Linux and cybersecurity fundamentals.
+
+## Connect With Me
+
+- **LinkedIn:** -www.linkedin.com/in/anushka-pawn-63876b312
+- **Email:** - anushkapawn20@gmail.com
